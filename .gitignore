@@ -1,0 +1,7 @@
+# Build output
+bin/
+obj/
+
+# Code::Blocks project files (optional, keep .cbp if you want)
+*.depend
+*.layout
